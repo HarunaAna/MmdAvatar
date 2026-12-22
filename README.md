@@ -1,4 +1,4 @@
-# MmdAvatar · FF14 本地 MMD 人物替换插件（CustomSteve 风格）
+# MmdAvatar · FF14 本地 MMD 人物替换插件
 
 在《最终幻想 14》（国服 DX11 · Dalamud API 15）中直接本地加载 **`.pmx`** MMD 人物模型与 **`.vmd`** 动作，像 Minecraft 的 **CustomSteve / Yes Steve Model** 一样将本机角色替换为二次元 MMD 人物并游玩。
 
