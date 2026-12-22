@@ -3,6 +3,8 @@
     <TargetFramework>net10.0-windows7.0</TargetFramework>
     <Version>1.0.0.0</Version>
     <FileVersion>1.0.0.0</FileVersion>
+    <Authors>HarunaAya &amp; Gemini</Authors>
+    <Company>HarunaAya &amp; Gemini</Company>
     <PlatformTarget>x64</PlatformTarget>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <Nullable>enable</Nullable>
