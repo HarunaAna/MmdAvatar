@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "MmdAvatar.Tests/1.0.0": {
+        "dependencies": {
+          "TerraFX.Interop.Windows": "10.0.26100.5"
+        },
+        "runtime": {
+          "MmdAvatar.Tests.dll": {}
+        }
+      },
+      "TerraFX.Interop.Windows/10.0.26100.5": {
+        "runtime": {
+          "TerraFX.Interop.Windows.dll": {
+            "assemblyVersion": "10.0.26100.5",
+            "fileVersion": "10.0.26100.5"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MmdAvatar.Tests/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "TerraFX.Interop.Windows/10.0.26100.5": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

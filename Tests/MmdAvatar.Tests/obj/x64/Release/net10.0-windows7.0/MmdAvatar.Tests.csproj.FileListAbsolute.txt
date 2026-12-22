@@ -1,0 +1,17 @@
+C:\Users\HarunaAya\Downloads\WorkSpace\MmdAvatar\Tests\MmdAvatar.Tests\obj\x64\Release\net10.0-windows7.0\MmdAvatar.Tests.csproj.AssemblyReference.cache
+C:\Users\HarunaAya\Downloads\WorkSpace\MmdAvatar\Tests\MmdAvatar.Tests\obj\x64\Release\net10.0-windows7.0\MmdAvatar.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HarunaAya\Downloads\WorkSpace\MmdAvatar\Tests\MmdAvatar.Tests\obj\x64\Release\net10.0-windows7.0\MmdAvatar.Tests.AssemblyInfoInputs.cache
+C:\Users\HarunaAya\Downloads\WorkSpace\MmdAvatar\Tests\MmdAvatar.Tests\obj\x64\Release\net10.0-windows7.0\MmdAvatar.Tests.AssemblyInfo.cs
+C:\Users\HarunaAya\Downloads\WorkSpace\MmdAvatar\Tests\MmdAvatar.Tests\obj\x64\Release\net10.0-windows7.0\MmdAvatar.Tests.csproj.CoreCompileInputs.cache
+C:\Users\HarunaAya\Downloads\WorkSpace\MmdAvatar\Tests\MmdAvatar.Tests\bin\x64\Release\net10.0-windows7.0\MmdAvatar.Tests.exe
+C:\Users\HarunaAya\Downloads\WorkSpace\MmdAvatar\Tests\MmdAvatar.Tests\bin\x64\Release\net10.0-windows7.0\MmdAvatar.Tests.deps.json
+C:\Users\HarunaAya\Downloads\WorkSpace\MmdAvatar\Tests\MmdAvatar.Tests\bin\x64\Release\net10.0-windows7.0\MmdAvatar.Tests.runtimeconfig.json
+C:\Users\HarunaAya\Downloads\WorkSpace\MmdAvatar\Tests\MmdAvatar.Tests\bin\x64\Release\net10.0-windows7.0\MmdAvatar.Tests.dll
+C:\Users\HarunaAya\Downloads\WorkSpace\MmdAvatar\Tests\MmdAvatar.Tests\bin\x64\Release\net10.0-windows7.0\MmdAvatar.Tests.pdb
+C:\Users\HarunaAya\Downloads\WorkSpace\MmdAvatar\Tests\MmdAvatar.Tests\bin\x64\Release\net10.0-windows7.0\TerraFX.Interop.Windows.dll
+C:\Users\HarunaAya\Downloads\WorkSpace\MmdAvatar\Tests\MmdAvatar.Tests\obj\x64\Release\net10.0-windows7.0\MmdAvata.57E4D774.Up2Date
+C:\Users\HarunaAya\Downloads\WorkSpace\MmdAvatar\Tests\MmdAvatar.Tests\obj\x64\Release\net10.0-windows7.0\MmdAvatar.Tests.dll
+C:\Users\HarunaAya\Downloads\WorkSpace\MmdAvatar\Tests\MmdAvatar.Tests\obj\x64\Release\net10.0-windows7.0\refint\MmdAvatar.Tests.dll
+C:\Users\HarunaAya\Downloads\WorkSpace\MmdAvatar\Tests\MmdAvatar.Tests\obj\x64\Release\net10.0-windows7.0\MmdAvatar.Tests.pdb
+C:\Users\HarunaAya\Downloads\WorkSpace\MmdAvatar\Tests\MmdAvatar.Tests\obj\x64\Release\net10.0-windows7.0\MmdAvatar.Tests.genruntimeconfig.cache
+C:\Users\HarunaAya\Downloads\WorkSpace\MmdAvatar\Tests\MmdAvatar.Tests\obj\x64\Release\net10.0-windows7.0\ref\MmdAvatar.Tests.dll

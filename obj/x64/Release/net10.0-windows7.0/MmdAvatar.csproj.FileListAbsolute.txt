@@ -1,0 +1,11 @@
+C:\Users\HarunaAya\Downloads\WorkSpace\MmdAvatar\obj\x64\Release\net10.0-windows7.0\MmdAvatar.csproj.AssemblyReference.cache
+C:\Users\HarunaAya\Downloads\WorkSpace\MmdAvatar\obj\x64\Release\net10.0-windows7.0\MmdAvatar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HarunaAya\Downloads\WorkSpace\MmdAvatar\obj\x64\Release\net10.0-windows7.0\MmdAvatar.AssemblyInfoInputs.cache
+C:\Users\HarunaAya\Downloads\WorkSpace\MmdAvatar\obj\x64\Release\net10.0-windows7.0\MmdAvatar.AssemblyInfo.cs
+C:\Users\HarunaAya\Downloads\WorkSpace\MmdAvatar\obj\x64\Release\net10.0-windows7.0\MmdAvatar.csproj.CoreCompileInputs.cache
+C:\Users\HarunaAya\Downloads\WorkSpace\MmdAvatar\bin\x64\Release\net10.0-windows7.0\MmdAvatar.json
+C:\Users\HarunaAya\Downloads\WorkSpace\MmdAvatar\bin\x64\Release\net10.0-windows7.0\MmdAvatar.deps.json
+C:\Users\HarunaAya\Downloads\WorkSpace\MmdAvatar\bin\x64\Release\net10.0-windows7.0\MmdAvatar.dll
+C:\Users\HarunaAya\Downloads\WorkSpace\MmdAvatar\bin\x64\Release\net10.0-windows7.0\MmdAvatar.pdb
+C:\Users\HarunaAya\Downloads\WorkSpace\MmdAvatar\obj\x64\Release\net10.0-windows7.0\MmdAvatar.dll
+C:\Users\HarunaAya\Downloads\WorkSpace\MmdAvatar\obj\x64\Release\net10.0-windows7.0\MmdAvatar.pdb

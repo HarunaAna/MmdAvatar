@@ -1,0 +1,22 @@
+{
+  "Author": "MmdAvatar",
+  "Name": "MmdAvatar",
+  "InternalName": "MmdAvatar",
+  "AssemblyVersion": "1.0.0.0",
+  "Description": "在 FF14 中本地加载 MMD (.pmx/.vmd) 人物模型替换自身外观：支持 DX11 场景深度遮挡、FF14 实时光照联动、Havok 骨架与面部表情实时同步、VMD 动作播放、头发/裙摆物理、双眼锚定第一/第三人称视角、头顶名牌本地高度浮动及分职业原版武器对齐。",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "Punchline": "在 FF14 中本地加载 MMD (.pmx/.vmd) 人物模型进行游玩。",
+  "Tags": [
+    "mmd",
+    "pmx",
+    "vmd",
+    "avatar",
+    "model"
+  ],
+  "AcceptsFeedback": false
+}
