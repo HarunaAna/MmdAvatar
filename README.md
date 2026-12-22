@@ -15,7 +15,6 @@
 2. **三种动作驱动模式**
    * **实时同步 FF14 动作（Live Retarget，默认推荐）**：Hook 游戏动画回调后实时读取角色 `hkaPose` 模型空间姿态，结合 `ReferencePose` 自动补偿 A-Pose/T-Pose 差异，驱动 MMD 骨骼——日常走跑跳、放技能、情感动作、坐骑、甚至与 Kinesis 叠加都能自动跟随。
    * **VMD 动作播放器（VMD Player）**：直接选择任意 `.vmd` 文件在游戏内播放（支持播放/暂停/循环/进度条/倍速）。
-   * **CustomSteve 状态机（StateMachine）**：可分别绑定待机/步行/慢跑/疾跑/跳跃的 `.vmd`，按游戏内移速与跳跃状态自动切换并平滑过渡。
 3. **DX11 独立渲染 + 场景真实深度遮挡**
    * 私有 DX11 Deferred Context 渲染，不污染游戏渲染状态。
    * GPU `StructuredBuffer` 蒙皮（无 256 骨骼数量上限）、MMD Toon 着色、球面贴图（乘算/加算）、背面法线描边、脚底接触阴影。
